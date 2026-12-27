@@ -90,7 +90,7 @@ namespace Dewhaven.Editor
         public static string AndroidVoice()=>AndroidPackage("2.2.0",12,"Dewhaven-Unity-2.2-VO.apk");
         public static string AndroidCompact()=>AndroidPackage("2.3.0",13,"Dewhaven-Unity-2.3.apk");
         public static string AndroidQuietWorld()=>AndroidPackage("2.4.0",14,"Dewhaven-Unity-2.4.apk");
-        public static string AndroidPlay()=>AndroidBundle("1.0.3",4,"Dewhaven-1.0.3.aab");
+        public static string AndroidPlay()=>AndroidBundle("1.0.4",5,"Dewhaven-1.0.4.aab");
         public static string QueueAndroidPlay()=>QueuePackage(AndroidPlay,"android-play-build-result.json");
         private static string AndroidBundle(string version,int code,string file)
         {

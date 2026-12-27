@@ -127,7 +127,7 @@ namespace Dewhaven
         public void RewardRest()
         {
             if(!policy.CanReward(game.State,Now,out var reason)){game.UI.Toast(reason);return;}
-            if(!RewardReady){game.UI.Toast("No demo ad is ready. Ordinary rest is always available.");return;}
+            if(!RewardReady){game.UI.Toast("No ad is ready. Ordinary rest is always available.");return;}
             var state=game.State;int slot=state.slot,day=state.totalDays;string receipt=Guid.NewGuid().ToString("N");Hold();
             rewarded.Show(reward=>Main(()=>
             {
@@ -141,7 +141,7 @@ namespace Dewhaven
             Hold();interstitial.Show();
         }
         public void Privacy()
-        {ConsentForm.ShowPrivacyOptionsForm(error=>Main(()=>{if(error!=null)game.UI.Toast("Google's demo application has no privacy options form.");}));}
+        {ConsentForm.ShowPrivacyOptionsForm(error=>Main(()=>{if(error!=null)game.UI.Toast("No privacy options form is available.");}));}
         private void Update()
         {
 #if UNITY_ANDROID && !UNITY_EDITOR

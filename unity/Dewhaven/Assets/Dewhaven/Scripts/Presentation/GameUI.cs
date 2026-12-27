@@ -284,7 +284,7 @@ namespace Dewhaven
         {
             var p=Open(exhausted?"A late night":"Turn in for the night?");Text(p,exhausted?"It is time to rest. Your bag will be kept.":"Watered crops grow overnight. Your shipment will be paid at dawn.",24,136,W-48,130,18,Muted);
             int shipment=game.State.shipping.Sum(x=>ContentRegistry.SellPrice(x.Key)*x.Value);Text(p,"Shipping  ·  "+shipment.ToString("N0")+" gold",24,320,W-48,54,22,Ink,true);
-            if(!exhausted&&game.Context()?.kind=="sleep")Button(p,"Optional demo ad · +25 energy",24,434,W-48,54,()=>game.Ads.RewardRest()).interactable=game.State.energy<game.State.maxEnergy;
+            if(!exhausted&&game.Context()?.kind=="sleep")Button(p,"Watch ad · +25 energy",24,434,W-48,54,()=>game.Ads.RewardRest()).interactable=game.State.energy<game.State.maxEnergy;
             Button(p,"Sleep until morning",24,H-146,W-48,52,()=>game.Sleep(),true);if(!exhausted)Button(p,"Stay awake",24,H-80,W-48,48,ClosePanel);
         }
         public void Dawn(int payment){Toast(payment>0?"Shipment paid  +"+payment.ToString("N0")+" gold":"Your energy is restored.");coinPulse=.6f;}

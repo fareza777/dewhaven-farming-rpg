@@ -52,3 +52,5 @@ Thumbs.db
 **/keystore.properties
 **/credentials*.json
 **/service-account*.json
+# New-style upload key password files (e.g. dewhaven-upload-2026-12.keystore.properties)
+*.keystore.properties
